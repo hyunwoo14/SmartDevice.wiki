@@ -148,7 +148,7 @@ PWM이란 디지털 신호 중 특정한 형태를 띈 신호를 말하는 용�
 ### PWM 활용 예시
 가장 간단한 예시는 RGBLLED이다.
 
-![](https://ifh.cc/g/11lZGH.png)
+![](https://ifh.cc/g/jrTmy1.png)
 
 위 그림처럼 색상의 강도를 다르게 해서 원하는 빛의 색을 만들 때 PWM이 사용이 된다.
 
