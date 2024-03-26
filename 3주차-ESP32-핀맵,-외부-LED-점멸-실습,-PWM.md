@@ -148,7 +148,7 @@ PWM(pulse width modulation)이란 이름 그대로는 펄스 폭 변조라는 �
 
 ![](https://mblogthumb-phinf.pstatic.net/MjAxOTA1MTZfMTk1/MDAxNTU3OTY4Mzg2NTk4.ouM8nUZovOCa3KzA7cE-wGvZEbGT7bPNsU4v0JPmgpAg.agQO8qHhAvM2Y49X1pxYzJH1ucDg-46KRgNn_5EU_iIg.PNG.codingbird/%EA%B7%B8%EB%A6%BC2.png?type=w800)
 
-          [아날로그 신호와 디지털 신호]
+[아날로그 신호와 디지털 신호]
 
 디지털 신호의 출력이 HIGH인 시간과 LOW인 시간의 비율을 조정해서 아날로그 효과를 내는 방법이기 때문에 디지털 신호 만을 사용하는 마이크로 컨트롤러에서 아날로그 신호가 필요할 때 매우 유용하게 사용된다.
 ### PWM 활용 예시
