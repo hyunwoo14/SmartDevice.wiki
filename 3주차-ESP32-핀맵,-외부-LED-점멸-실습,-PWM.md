@@ -16,6 +16,10 @@
 # 외부 LED 점멸 실습
 ## 디지털 출력을 이용한외부 LED 켜고 끄기
 
+### 회로
+
+![](https://ifh.cc/g/Pg3xDG.jpg)
+
 ### 코드
 <pre>
 <code>
@@ -40,6 +44,11 @@ LED를 4번 핀에 연결했으므로 핀 번호를 4번으로 설정하고, led
 [![](https://ifh.cc/v/MfzWza.mp4)](https://github.com/hyunwoo14/SmartDevice/assets/163418206/2f2a3ebb-a167-4f21-b0a1-0fba611faaaa)
 
 ## 아날로그 출력을 이용한 외부 LED 켜고 끄기
+
+### 회로
+
+![](https://ifh.cc/g/Pg3xDG.jpg)
+
 ### 코드
 <pre>
 <code>
@@ -68,6 +77,11 @@ void loop() {
 https://github.com/hyunwoo14/SmartDevice/assets/163418206/c498794c-14de-422c-882e-e4e1074ebd16
 
 ## 디지털 입력을 이용한 외부 LED 켜고 끄기
+
+### 회로
+
+![](https://ifh.cc/g/jJhybp.jpg)
+
 ### 코드
 <pre>
 <code>
@@ -98,6 +112,11 @@ void loop() {
 https://github.com/hyunwoo14/SmartDevice/assets/163418206/2ecf3aa4-c971-4a75-af51-47381e29dc46
 
 ## 아날로그 입력을 이용한 외부 LED 켜고 끄기
+
+### 회로
+
+![](https://ifh.cc/g/BFAzyp.jpg)
+
 ### 코드
 <pre>
 <code>
