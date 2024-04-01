@@ -80,7 +80,7 @@ void loop() {
 안드로이드 앱 "Serial Bluetooth Terminal"을 설치한다.
 ![](https://ifh.cc/g/7HOdVR.jpg)
 
-
+![](https://ifh.cc/g/sO4y8c.jpg) ![](https://ifh.cc/g/PBBgXM.jpg)
 
 <pre>
 <code>
