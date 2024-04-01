@@ -83,7 +83,9 @@ void loop() {
 스마트폰의 블루투스 설정에서 "ESP-BT-Slave-hw"를 찾아 등록한다.
 ![](https://ifh.cc/g/sO4y8c.jpg) ![](https://ifh.cc/g/PBBgXM.jpg)
 
+
 ![](https://ifh.cc/g/yZP84n.jpg) ![](https://ifh.cc/g/AVTytq.jpg)
+
 ![](https://ifh.cc/g/A3P8T8.jpg) ![](https://ifh.cc/g/CXm9ch.jpg)
 
 <pre>
