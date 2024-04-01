@@ -12,7 +12,7 @@
 + 후기
 
 # Bluetooth란?
-### Bluetooth 정의
+## Bluetooth 정의
 
 <pre>
 <code>
