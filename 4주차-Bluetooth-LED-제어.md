@@ -1,3 +1,19 @@
+# 목차
++ Bluetooth란?
+  + Bluetooth 정의
++ 외부 LED 점멸 실습
+  + 디지털 출력을 이용한외부 LED 켜고 끄기
+  + 아날로그 출력을 이용한 외부 LED 켜고 끄기
+  + 디지털 입력을 이용한 외부 LED 켜고 끄기
+  + 아날로그 입력을 이용한 외부 LED 켜고 끄기
++ PWM이란?
+  + PWM의 정의
+  + PWM의 활용 예시
++ 후기
+
+# Bluetooth란?
+### Bluetooth 정의
+
 <pre>
 <code>
 #include "BluetoothSerial.h"
