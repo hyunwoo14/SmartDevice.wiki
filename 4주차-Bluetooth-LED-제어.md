@@ -91,6 +91,7 @@ void loop() {
 Arduino에서 시리얼 모니터를 열고 서로 메세지를 보낸다.
 
 https://github.com/hyunwoo14/SmartDevice/assets/163418206/86aa5745-db5e-45e6-b191-0383faad6013
+
 ![](https://ifh.cc/g/L3wFH2.png)
 
 <pre>
