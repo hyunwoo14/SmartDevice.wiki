@@ -78,7 +78,7 @@ void loop() {
 
 ### 통신 방법
 안드로이드 앱 "Serial Bluetooth Terminal"을 설치한다.
-![](https://ifh.cc/g/hC6CzZ.jpg)
+![](https://ifh.cc/g/7HOdVR.jpg)
 
 
 
