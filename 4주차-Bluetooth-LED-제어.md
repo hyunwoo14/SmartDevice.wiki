@@ -80,6 +80,7 @@ void loop() {
 안드로이드 앱 "Serial Bluetooth Terminal"을 설치한다.
 ![](https://ifh.cc/g/7HOdVR.jpg)
 
+스마트폰의 블루투스 설정에서 "ESP-BT-Slave-hw"를 찾아 등록한다.
 ![](https://ifh.cc/g/sO4y8c.jpg) ![](https://ifh.cc/g/PBBgXM.jpg)
 
 <pre>
