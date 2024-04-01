@@ -1,11 +1,11 @@
 # 목차
 + Bluetooth란?
   + Bluetooth 정의
-+ 외부 LED 점멸 실습
-  + 디지털 출력을 이용한외부 LED 켜고 끄기
-  + 아날로그 출력을 이용한 외부 LED 켜고 끄기
-  + 디지털 입력을 이용한 외부 LED 켜고 끄기
-  + 아날로그 입력을 이용한 외부 LED 켜고 끄기
++ Arduino와 스마트폰 블루투스 통신하기
+  + 예제
+  + 코드
+  + 통신 방법
+  + 
 + PWM이란?
   + PWM의 정의
   + PWM의 활용 예시
@@ -24,7 +24,15 @@ Bluetooth는 휴대폰, 노트북, 이어폰, 헤드폰 등의 휴대기기를 �
 + 슬레이브(slave)기기
 다른 장치나 프로세스에 의해  제어되는 장치나 프로세스
 ![](https://kangssu.com/wed07/images/pre_exp/masterslave.png)
+
+
 예를 들어 스마트폰과 무선 이어폰을 연결한다면, 스마트폰이 마스터가 되고 이어폰이 슬레이브가 된다. 마스터 기기인 스마트폰에서 주변 모든 블루투스 기기를 탐색하고, 탐색해서 나온 여러 기기 중에 연결을 원하는 슬레이브 기기인 이어폰을 선택하면 연결 되는 방식이다.
+
+### 예제
+File -> Examples -> BluetoothSerial -> SerialToSerialBT 예제를 연다.
+![](https://ifh.cc/g/S68WgL.png)
+
+### 코드
 
 <pre>
 <code>
@@ -67,6 +75,11 @@ void loop() {
 }
 </code>
 </pre>
+
+### 통신 방법
+안드로이드 앱 "Serial Bluetooth Terminal"을 설치한다.
+![](https://ifh.cc/g/hC6CzZ.jpg)
+
 
 
 <pre>
