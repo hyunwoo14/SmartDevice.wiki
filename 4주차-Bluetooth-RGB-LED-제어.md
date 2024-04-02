@@ -77,18 +77,18 @@ void loop() {
 </code>
 </pre>
 
-### 통신 방법
+### 통신 실습
+
 안드로이드 앱 "Serial Bluetooth Terminal"을 설치한다.
+
 ![](https://ifh.cc/g/7HOdVR.jpg)
 
 스마트폰의 블루투스 설정에서 "ESP-BT-Slave-hw"를 찾아 등록한다.
 
-![](https://ifh.cc/g/sO4y8c.jpg)![](https://ifh.cc/g/PBBgXM.jpg)
+![](https://ifh.cc/g/sO4y8c.jpg)  ![](https://ifh.cc/g/PBBgXM.jpg)
 
 
-![](https://ifh.cc/g/yZP84n.jpg)![](https://ifh.cc/g/AVTytq.jpg)
-
-![](https://ifh.cc/g/A3P8T8.jpg)![](https://ifh.cc/g/CXm9ch.jpg)
+![](https://ifh.cc/g/yZP84n.jpg) ![](https://ifh.cc/g/AVTytq.jpg) ![](https://ifh.cc/g/A3P8T8.jpg) ![](https://ifh.cc/g/CXm9ch.jpg)
 
 Arduino에서 시리얼 모니터를 열고 서로 메세지를 보낸다.
 
