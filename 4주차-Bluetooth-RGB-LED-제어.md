@@ -23,6 +23,7 @@ Bluetooth는 휴대폰, 노트북, 이어폰, 헤드폰 등의 휴대기기를 �
 하나 이상의 다른 장치나 프로세스를 제어하는 장치나 프로세스
 + 슬레이브(slave)기기
 다른 장치나 프로세스에 의해  제어되는 장치나 프로세스
+
 ![](https://kangssu.com/wed07/images/pre_exp/masterslave.png)
 
 
