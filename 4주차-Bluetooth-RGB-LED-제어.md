@@ -96,6 +96,13 @@ https://github.com/hyunwoo14/SmartDevice/assets/163418206/86aa5745-db5e-45e6-b19
 
 ![](https://ifh.cc/g/L3wFH2.png)
 
+휴대폰과 컴퓨터 간의 블루투스가 연결되어 메세지를 주고받는다.
+
+# Bluetooth RGB LED 제어
+### 회로도
+
+![](https://ifh.cc/g/bWFKmh.jpg)
+
 <pre>
 <code>
 #define RED_PIN 4
