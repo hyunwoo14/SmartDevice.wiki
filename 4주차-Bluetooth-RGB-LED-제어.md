@@ -134,11 +134,11 @@ void loop() {
 4번 핀에 R을, 2번 핀에 B를, 15번 핀에 G를 연결하였으므로, 각각 핀을 지정하고 모든 핀을 HIGH로 설정하여 LED를 꺼진 상태로  초기화한다. 각 색상 핀을 0으로 설정하면 해당 색상이 켜지고, 255로  설정하면 해당 색상이 꺼진다.
 
 ### 실습 사진
-![](https://ifh.cc/g/LNQQNl.jpg) ![](https://ifh.cc/g/rn9NCl.jpg) ![](https://ifh.cc/g/rMDNAb.jpg)
+![](https://ifh.cc/g/ago9Th.jpg) ![](https://ifh.cc/g/g22VS5.jpg) ![](https://ifh.cc/g/KT94LT.jpg)
 
 위와 같이 핀을 0으로 설정한 색상의 색이 LED에 켜진다.
 
-![](https://ifh.cc/g/XVQ3cK.jpg)
+![](https://ifh.cc/g/csfmGx.jpg)
 
 빨간색과 초록색 핀 둘 다 0으로 설정하면 위와 같이 노란 색이 켜진다.
 ![](https://ifh.cc/g/JsDhWc.png)
