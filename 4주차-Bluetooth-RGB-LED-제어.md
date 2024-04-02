@@ -9,6 +9,7 @@
   + 회로도
   + 코드
   + 코드 설명
+  + 실습 사진
 + 후기
 
 # Bluetooth란?
@@ -141,8 +142,7 @@ void loop() {
 ![](https://ifh.cc/g/csfmGx.jpg)
 
 빨간색과 초록색 핀 둘 다 0으로 설정하면 위와 같이 노란 색이 켜진다.
+
 ![](https://ifh.cc/g/JsDhWc.png)
 
-전자기파 주파수
-
-무선통신 위키
+# 후기
