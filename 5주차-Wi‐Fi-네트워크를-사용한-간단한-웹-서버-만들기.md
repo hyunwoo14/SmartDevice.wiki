@@ -95,14 +95,8 @@ ESP32에 할당된 주소를 인터넷 브라우저에 입력한다.
 추가적으로 HTML을 사용하여 글자 크기, 글꼴, 글자의 색을 변경하여 보았다.
 
 ### 코드
-<pre>
-<code>
-void handleRoot() {
-  String html = "<p style='color:blue; font-size:60px; font-style:oblique;'>Hello from ESP32!</p>";
-  server.send(200, "text/html", html);
-}
-</code>
-</pre>
+
+![](https://ifh.cc/g/mH9lz9.png)
 
 ### 결과
 
