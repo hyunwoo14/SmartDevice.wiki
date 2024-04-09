@@ -95,18 +95,5 @@ ESP32에 할당된 주소를 인터넷 브라우저에 입력한다.
 
 ### 폰트 색 변경
 
-const char index_html[] PROGMEM = R"rawliteral(
-<!DOCTYPE html>
-<html>
-<head>
-
-</head>
-<body>
-  <h1>ESP32 웹 서버</h1>
-  <p>GPIO 2 - 상태 %STATE%</p>
-  %BUTTON%
-</body>
-</html>
-)rawliteral";
 
 # 후기
