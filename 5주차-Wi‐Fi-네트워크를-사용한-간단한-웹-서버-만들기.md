@@ -6,7 +6,10 @@
 + 간단한 웹사이트 만들기
   + 코드
   + 결과
-  + 폰트 바꾸기
++ 폰트 변경
+  + 폰트 크기 조정
+  + 폰트 글씨체 변경
+  + 폰트 색 변경
 + 후기
 
 # 웹(Web)이란?
@@ -84,12 +87,26 @@ ESP32에 할당된 주소를 인터넷 브라우저에 입력한다.
 
 ![](https://ifh.cc/g/vf2AX3.jpg)
 
-### 폰트 바꾸기
+# 폰트 변경
 
+### 폰트 크기 조정
 
-과제(HTML)
-폰트 키우기
-폰트 바꾸기
-폰트 색넣기
+### 폰트 글씨체 변경
+
+### 폰트 색 변경
+
+const char index_html[] PROGMEM = R"rawliteral(
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+  <h1>ESP32 웹 서버</h1>
+  <p>GPIO 2 - 상태 %STATE%</p>
+  %BUTTON%
+</body>
+</html>
+)rawliteral";
 
 # 후기
