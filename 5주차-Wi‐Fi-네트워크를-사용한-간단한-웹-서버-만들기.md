@@ -31,6 +31,8 @@ HTML(Hyper Text Markup Language)은 웹 페이지 표시를 위해 개발 된 �
 
 # 간단한 웹사이트 만들기
 
+Wi-Fi 네트워크를 사용하여 ESP32를 통해 간단한 웹 서버를 만든다.
+
 ### 코드
 <pre>
 <code>
