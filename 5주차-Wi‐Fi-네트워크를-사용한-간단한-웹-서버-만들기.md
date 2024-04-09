@@ -6,7 +6,9 @@
 + 간단한 웹사이트 만들기
   + 코드
   + 결과
-  + 글꼴 변경
++ 글꼴 변경
+  +코드
+  +결과
 + 후기
 
 # 웹(Web)이란?
@@ -91,7 +93,7 @@ ESP32에 할당된 주소를 인터넷 브라우저에 입력한다.
 <code>
 void handleRoot() {
   String html = "<p style='color:blue; font-size:60px; font-style:oblique;'>Hello from ESP32!</p>";
-  server.send(200, "text/html", html);   // "/" 경로에 대한 요청을 처리하는 핸들러 함수입니다.
+  server.send(200, "text/html", html);
 }
 </code>
 </pre>
