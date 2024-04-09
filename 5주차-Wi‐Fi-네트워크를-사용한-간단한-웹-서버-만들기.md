@@ -4,7 +4,6 @@
   + 팀 버너스리
   + HTML정의
 + 간단한 웹사이트 만들기
-  + 예제
   + 코드
   + 결과
   + 폰트 바꾸기
@@ -30,15 +29,7 @@ HTML(Hyper Text Markup Language)은 웹 페이지 표시를 위해 개발 된 �
 
 # 간단한 웹사이트 만들기
 
-### 예제
-
 ### 코드
-
-### 결과
-
-### 폰트 바꾸기
-
-
 <pre>
 <code>
 #include <WiFi.h>        // WiFi 라이브러리를 포함합니다.
@@ -84,11 +75,17 @@ void loop() {
 </code>
 </pre>
 
+### 결과
+시리얼 모니터 창을 열고 ESP32에 할당된 IP 주소를 확인한다.
 
-ssid, password
-Ip
-DHCP, Ip4
-팀 버너스리
+![](https://ifh.cc/g/p3H9OX.png)
+
+ESP32에 할당된 주소를 인터넷 브라우저에 입력한다.
+
+![](https://ifh.cc/g/pWWFXJ.jpg)
+
+### 폰트 바꾸기
+
 
 과제(HTML)
 폰트 키우기
