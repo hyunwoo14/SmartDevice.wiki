@@ -82,7 +82,7 @@ void loop() {
 
 ESP32에 할당된 주소를 인터넷 브라우저에 입력한다.
 
-![](https://ifh.cc/g/pWWFXJ.jpg)
+![](https://ifh.cc/g/vf2AX3.jpg)
 
 ### 폰트 바꾸기
 
