@@ -6,10 +6,6 @@
 + 간단한 웹사이트 만들기
   + 코드
   + 결과
-+ 폰트 변경
-  + 폰트 크기 조정
-  + 폰트 글씨체 변경
-  + 폰트 색 변경
 + 후기
 
 # 웹(Web)이란?
@@ -87,13 +83,8 @@ ESP32에 할당된 주소를 인터넷 브라우저에 입력한다.
 
 ![](https://ifh.cc/g/vf2AX3.jpg)
 
-# 폰트 변경
-
-### 폰트 크기 조정
-
-### 폰트 글씨체 변경
-
-### 폰트 색 변경
-
-
 # 후기
+void handleRoot() {
+  String html = "<h1 style='color:red; font-weight:bold; font-style:italic;'>Hello from ESP32!</h1>";
+  server.send(200, "text/html", html);   // "/" 경로에 대한 요청을 처리하는 핸들러 함수입니다.
+}
