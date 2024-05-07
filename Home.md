@@ -6,3 +6,4 @@
 + [5주차 Wi‐Fi 네트워크를 사용한 간단한 웹 서버 만들기](https://github.com/hyunwoo14/SmartDevice/wiki/5%EC%A3%BC%EC%B0%A8-Wi%E2%80%90Fi-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%9B%B9-%EC%84%9C%EB%B2%84-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 + [6주차 웹 서버를 이용한 LED제어](https://github.com/hyunwoo14/SmartDevice/wiki/6%EC%A3%BC%EC%B0%A8-%EC%9B%B9-%EC%84%9C%EB%B2%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-LED%EC%A0%9C%EC%96%B4)
 + [7주차 웹 서버를 이용한 온습도 제어](https://github.com/hyunwoo14/SmartDevice/wiki/7%EC%A3%BC%EC%B0%A8-%EC%9B%B9-%EC%84%9C%EB%B2%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%A0%9C%EC%96%B4)
++ [8주차 외부 접속 웹 서버](https://github.com/hyunwoo14/SmartDevice/wiki/8%EC%A3%BC%EC%B0%A8-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EC%9B%B9-%EC%84%9C%EB%B2%84)
