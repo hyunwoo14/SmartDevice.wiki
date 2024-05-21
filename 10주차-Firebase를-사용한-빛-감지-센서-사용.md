@@ -28,8 +28,7 @@
 
 빌드에서 Realtime Database로 이동하고 데이터베이스 만들기를 클릭한다.
 
-![](https://ifh.cc/g/g08DGg.jpg)
-![](https://ifh.cc/g/amATQj.jpg)
+![](https://ifh.cc/g/g08DGg.jpg)![](https://ifh.cc/g/amATQj.jpg)
 
 데이터베이스 설정도 아래와 같이 진행해 준다.
 
