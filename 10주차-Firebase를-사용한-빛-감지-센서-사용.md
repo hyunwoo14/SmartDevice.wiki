@@ -49,15 +49,19 @@
 ![](https://ifh.cc/g/PKm8Q9.png)
 ![](https://ifh.cc/g/ov24ZB.jpg)
 
-![](https://ifh.cc/g/xHgs3A.png)
+익명 방식을 선택하고, 사용 설정도 ON으로 바꾸어준다.
 
+![](https://ifh.cc/g/xHgs3A.png)
 ![](https://ifh.cc/g/Mts4Qs.png)
 
-![](https://ifh.cc/g/rj3jZP.png)
+프로젝트 설정으로 이동하여 웹 API키를 복사해둔다.
 
+![](https://ifh.cc/g/rj3jZP.png)
 ![](https://ifh.cc/g/O7VmdV.png)
 
 ### 라이브러리 설치
+
+"Firebase ESP32 Client by Mobizt"를 검색하고 설치한다.
 
 ![](https://ifh.cc/g/F7D8q2.png)
 
