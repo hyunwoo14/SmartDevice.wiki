@@ -3,6 +3,7 @@
   + Firebase 프로젝트 만들기
   + 라이브러리 설치
   + 코드
+  + 결과
 + 빛 감지 센서값 읽기
   + 회로
   + 코드
@@ -28,7 +29,8 @@
 
 빌드에서 Realtime Database로 이동하고 데이터베이스 만들기를 클릭한다.
 
-![](https://ifh.cc/g/g08DGg.jpg)![](https://ifh.cc/g/amATQj.jpg)
+![](https://ifh.cc/g/g08DGg.jpg)
+![](https://ifh.cc/g/amATQj.jpg)
 
 데이터베이스 설정도 아래와 같이 진행해 준다.
 
@@ -186,6 +188,10 @@ void loop() {
 
 </code>
 </pre>
+
+### 결과
+
+라이브러리에 버전을 최신버전으로도 해보고 다운그레이드 해봐도 계속 오류가 나서 결과를 얻지 못하였다.
 
 # 빛 감지 센서값 읽기
 
