@@ -18,6 +18,8 @@
 
 ### Firebase 프로젝트 만들기
 
+로그인을 한 뒤 프로젝트 만들기를 선택한다.
+
 ![](https://ifh.cc/g/na5KOw.jpg)
 
 ![](https://ifh.cc/g/9A8xYL.png)
