@@ -2,7 +2,7 @@
 + Firebase
   + Firebase 프로젝트 만들기
   + 라이브러리 설치
-  + 코
+  + 코드
 + 빛 감지 센서값 읽기
   + 회로
   + 코드
@@ -18,11 +18,37 @@
 
 ### Firebase 프로젝트 만들기
 
+![](https://ifh.cc/g/na5KOw.jpg)
 
-# 빛 감지 센서값 읽기
+![](https://ifh.cc/g/9A8xYL.png)
 
-### 회로
+![](https://ifh.cc/g/g08DGg.jpg)
 
+![](https://ifh.cc/g/amATQj.jpg)
+
+![](https://ifh.cc/g/jrsQ80.png)
+
+![](https://ifh.cc/g/WjSN0o.png)
+
+![](https://ifh.cc/g/wWHD7q.png)
+
+![](https://ifh.cc/g/Nkjxzx.png)
+
+![](https://ifh.cc/g/PKm8Q9.png)
+
+![](https://ifh.cc/g/ov24ZB.jpg)
+
+![](https://ifh.cc/g/xHgs3A.png)
+
+![](https://ifh.cc/g/Mts4Qs.png)
+
+![](https://ifh.cc/g/rj3jZP.png)
+
+![](https://ifh.cc/g/O7VmdV.png)
+
+### 라이브러리 설치
+
+![](https://ifh.cc/g/F7D8q2.png)
 
 ### 코드
 
@@ -146,5 +172,14 @@ void loop() {
 
 </code>
 </pre>
+
+# 빛 감지 센서값 읽기
+
+### 회로
+
+
+### 코드
+
+
 
 ### 결과
