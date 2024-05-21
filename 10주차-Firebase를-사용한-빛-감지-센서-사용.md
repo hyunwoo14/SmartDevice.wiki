@@ -36,8 +36,11 @@
 ![](https://ifh.cc/g/jrsQ80.png)
 ![](https://ifh.cc/g/WjSN0o.png)
 
+데이터베이스의 URL을 확인하고 복사해둔다.
 
 ![](https://ifh.cc/g/wWHD7q.png)
+
+데이터베이스의 읽기, 쓰기 규칙도 설정한다.
 
 ![](https://ifh.cc/g/V1bG2g.png)
 
