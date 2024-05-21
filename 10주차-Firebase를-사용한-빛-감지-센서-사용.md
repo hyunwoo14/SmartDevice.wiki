@@ -31,9 +31,11 @@
 ![](https://ifh.cc/g/g08DGg.jpg)
 ![](https://ifh.cc/g/amATQj.jpg)
 
-![](https://ifh.cc/g/jrsQ80.png)
+데이터베이스 설정도 아래와 같이 진행해 준다.
 
+![](https://ifh.cc/g/jrsQ80.png)
 ![](https://ifh.cc/g/WjSN0o.png)
+
 
 ![](https://ifh.cc/g/wWHD7q.png)
 
