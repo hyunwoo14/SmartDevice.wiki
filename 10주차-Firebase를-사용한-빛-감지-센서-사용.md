@@ -44,8 +44,9 @@
 
 ![](https://ifh.cc/g/V1bG2g.png)
 
-![](https://ifh.cc/g/PKm8Q9.png)
+빌드에서 Authentication로 이동하여 시작하기를 클릭한다.
 
+![](https://ifh.cc/g/PKm8Q9.png)
 ![](https://ifh.cc/g/ov24ZB.jpg)
 
 ![](https://ifh.cc/g/xHgs3A.png)
