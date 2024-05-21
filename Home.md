@@ -8,3 +8,4 @@
 + [7주차 웹 서버를 이용한 온습도 제어](https://github.com/hyunwoo14/SmartDevice/wiki/7%EC%A3%BC%EC%B0%A8-%EC%9B%B9-%EC%84%9C%EB%B2%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%A0%9C%EC%96%B4)
 + [8주차 외부 접속 웹 서버](https://github.com/hyunwoo14/SmartDevice/wiki/8%EC%A3%BC%EC%B0%A8-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EC%9B%B9-%EC%84%9C%EB%B2%84)
 + [9주차 MQTT를 이용한 초음파 센서 값 측정](https://github.com/hyunwoo14/SmartDevice/wiki/9%EC%A3%BC%EC%B0%A8-MQTT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%B4%88%EC%9D%8C%ED%8C%8C-%EC%84%BC%EC%84%9C-%EA%B0%92-%EC%B8%A1%EC%A0%95)
++ 
