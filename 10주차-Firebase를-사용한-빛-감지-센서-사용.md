@@ -22,7 +22,11 @@
 
 ![](https://ifh.cc/g/na5KOw.jpg)
 
+프로젝트 이름을 입력하고 진행한다.
+
 ![](https://ifh.cc/g/9A8xYL.png)
+
+
 
 ![](https://ifh.cc/g/g08DGg.jpg)
 
