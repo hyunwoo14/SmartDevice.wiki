@@ -26,10 +26,9 @@
 
 ![](https://ifh.cc/g/9A8xYL.png)
 
-
+빌드에서 Realtime Database로 이동하고 데이터베이스 만들기를 클릭한다.
 
 ![](https://ifh.cc/g/g08DGg.jpg)
-
 ![](https://ifh.cc/g/amATQj.jpg)
 
 ![](https://ifh.cc/g/jrsQ80.png)
