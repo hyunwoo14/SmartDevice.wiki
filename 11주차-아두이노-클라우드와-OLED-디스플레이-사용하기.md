@@ -50,10 +50,32 @@ SET UP NEW DEVICE를 선택하고 ESP32를 사용하므로 3rd Party를 클릭�
 
 ![](https://ifh.cc/g/1Yjacg.png) ![](https://ifh.cc/g/LQ5qDB.png)
 
+ESP32를 선택하고 메뉴에서 "DOIT ESP32 DEVKIT V1"을 선택한뒤 디바이스의 이름도 정해준다.
 
+![](https://ifh.cc/g/6ThRjQ.png) ![](https://ifh.cc/g/TGOYv9.png)
+
+"Device ID"와 "Security Key"를 복사해 둔다.
+
+![](https://ifh.cc/g/kBzgSR.png)
+
+Network에서 Configure 버튼을 클릭한다.
+
+![](https://ifh.cc/g/Mq1M52.png)
+
+네트워크 이름, 암호, "Security Kay"를 입력하고 저장한다.
+
+![](https://ifh.cc/g/3ha9AQ.png)
+
+Sketch 탭으로 가서 코드를 입력한다.
+
+![](https://ifh.cc/g/QGN4fw.png) 
 
 ### 코드
 
+
+
 ### 업로드
+
+![](https://ifh.cc/g/2c5m8L.png)
 
 ### 실행 결과
