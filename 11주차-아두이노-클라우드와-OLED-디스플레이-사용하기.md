@@ -92,6 +92,14 @@ Dashboard 메뉴로 가서 Dashboard를 생성한다.
 ![](https://ifh.cc/g/tYl1mj.png)
 ![](https://ifh.cc/g/SJqNn2.png)
 
+다음에는 temperature를 모니터링 할 Chart 위젯도 추가한 뒤 디바이스(ESP32)와 변수(temperature)를 선택하여 위젯에 연결해준다.
 
+![](https://ifh.cc/g/WDg3TP.png)
+![](https://ifh.cc/g/x2aPra.png)
+![](https://ifh.cc/g/9XR1Lv.png)
 
 ### 실행 결과
+
+![](https://ifh.cc/g/sqhMAO.png)
+![](https://ifh.cc/g/T5nRBm.jpg)
+![](https://ifh.cc/g/gkH0xp.jpg)
