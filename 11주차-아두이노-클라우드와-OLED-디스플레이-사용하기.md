@@ -38,6 +38,20 @@ LED 상태를 제어하는 led_state 변수를 추가한다.
 
 ![](https://ifh.cc/g/N0oBLr.png) ![](https://ifh.cc/g/8mkWQr.png)
 
+온습도 센서를 모니터링 하기 위해 temperature변수를 추가한다.
+
+![](https://ifh.cc/g/blsRWS.png) ![](https://ifh.cc/g/3Mwo2s.png)
+
+Associated Device 에서 Select Device 버튼을 클릭한다.
+
+![](https://ifh.cc/g/fKsDsC.png)
+
+SET UP NEW DEVICE를 선택하고 ESP32를 사용하므로 3rd Party를 클릭한다.
+
+![](https://ifh.cc/g/1Yjacg.png) ![](https://ifh.cc/g/LQ5qDB.png)
+
+
+
 ### 코드
 
 ### 업로드
