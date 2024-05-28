@@ -100,6 +100,17 @@ Dashboard 메뉴로 가서 Dashboard를 생성한다.
 
 ### 실행 결과
 
+위젯은 이곳에서 편집할 수 있다.
+
 ![](https://ifh.cc/g/sqhMAO.png)
+
+Switch 위젯의 상태에 따라 LED가 켜지고 꺼진다.
+
+OFF
 ![](https://ifh.cc/g/T5nRBm.jpg)
+
+ON
 ![](https://ifh.cc/g/gkH0xp.jpg)
+
+# OLED 디스플레이
+
