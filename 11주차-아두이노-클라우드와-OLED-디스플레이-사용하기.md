@@ -21,7 +21,10 @@
 
 ### 클라우드 설정
 
+https://cloud.arduino.cc/에 로그인 하고 오른쪽 상단의 메뉴를 통해 Cloud 사이트로 이동한다.
 
+![](https://ifh.cc/g/B8tQ2p.png)
+![](https://ifh.cc/g/8rCp8B.png)
 
 ### 코드
 
