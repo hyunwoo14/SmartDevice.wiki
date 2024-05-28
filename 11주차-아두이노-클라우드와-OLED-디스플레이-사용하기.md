@@ -249,6 +249,7 @@ void loop() {
 
 코드를 업로드하면 OLED 디스플레이에 Hello, World! 문자가 나온다.
 
+![](https://ifh.cc/g/72PnWQ.jpg)
 
 # OLED 디스플레이 시계
 
