@@ -76,6 +76,22 @@ Sketch 탭으로 가서 코드를 입력한다.
 
 ### 업로드
 
+위 코드를 입력하고 업로드 한다.
+
 ![](https://ifh.cc/g/2c5m8L.png)
+
+Dashboard 메뉴로 가서 Dashboard를 생성한다.
+
+![](https://ifh.cc/g/cfcQlF.png)
+
+시각적으로 볼 수 있는 위젯을 만든다.
+
+먼저 led_state 변수를 제어할 switch 위젯을 선택한뒤 디바이스(ESP32)와 변수(led_state)를 선택하여 위젯에 연결해준다.
+
+![](https://ifh.cc/g/vpR5TJ.png)
+![](https://ifh.cc/g/tYl1mj.png)
+![](https://ifh.cc/g/SJqNn2.png)
+
+
 
 ### 실행 결과
