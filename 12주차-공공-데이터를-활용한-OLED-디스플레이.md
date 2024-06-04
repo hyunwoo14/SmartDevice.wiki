@@ -17,11 +17,18 @@
 
 ### 공공 데이터 활용 신청
 
-(https://www.data.go.kr/) 공공 데이터 포털에 접속한다.
+(https://www.data.go.kr/) 공공 데이터 포털에 접속한 뒤 로그인 한다.
 
 ![](https://ifh.cc/g/Ylrn1m.png)
+
+"한국환경공단_에어코리아_대기오염정보" Open API 데이터를 활용하겠다.
+
 ![](https://ifh.cc/g/b3A4mz.png)
+
+오픈API에 들어가서 활용 신청 버튼을 클릭한다.
+
 ![](https://ifh.cc/g/FrGcDh.png)
+
 ![](https://ifh.cc/g/wMHMTo.png)
 ![](https://ifh.cc/g/wpsbrz.png)
 ![](https://ifh.cc/g/b3BnrQ.png)
