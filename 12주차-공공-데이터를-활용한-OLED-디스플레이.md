@@ -21,17 +21,32 @@
 
 ![](https://ifh.cc/g/Ylrn1m.png)
 
+
 "한국환경공단_에어코리아_대기오염정보" Open API 데이터를 활용하겠다.
 
 ![](https://ifh.cc/g/b3A4mz.png)
+
 
 오픈API에 들어가서 활용 신청 버튼을 클릭한다.
 
 ![](https://ifh.cc/g/FrGcDh.png)
 
+
+활용 목적을 입력한다.
 ![](https://ifh.cc/g/wMHMTo.png)
+
+
+측정소별 실시간 측정정보 조회 기능을 활용할 것이며 라이선스 표시에 동의한 후 활용신청한다.
+
 ![](https://ifh.cc/g/wpsbrz.png)
+
+
+인증키는 ESP32에서 활용하게 되므로 복사해서 메모해 둔다.
+
 ![](https://ifh.cc/g/b3BnrQ.png)
+
+
+
 ![](https://ifh.cc/g/VtcApx.jpg)
 ![](https://ifh.cc/g/ZqCa1t.png)
 ![](https://ifh.cc/g/Z1wJd8.png)
