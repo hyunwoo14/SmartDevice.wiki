@@ -10,3 +10,4 @@
 + [9주차 MQTT를 이용한 초음파 센서 값 측정](https://github.com/hyunwoo14/SmartDevice/wiki/9%EC%A3%BC%EC%B0%A8-MQTT%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%B4%88%EC%9D%8C%ED%8C%8C-%EC%84%BC%EC%84%9C-%EA%B0%92-%EC%B8%A1%EC%A0%95)
 + [10주차 Firebase를 사용한 빛 감지 센서](https://github.com/hyunwoo14/SmartDevice/wiki/10%EC%A3%BC%EC%B0%A8-Firebase%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%9C-%EB%B9%9B-%EA%B0%90%EC%A7%80-%EC%84%BC%EC%84%9C)
 + [11주차 아두이노 클라우드와 OLED 디스플레이 사용하기](https://github.com/hyunwoo14/SmartDevice/wiki/11%EC%A3%BC%EC%B0%A8-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%99%80-OLED-%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+[12주차 공공데이터를 활용한 OLED디스플레이](https://github.com/hyunwoo14/SmartDevice/wiki/12%EC%A3%BC%EC%B0%A8-%EA%B3%B5%EA%B3%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-OLED-%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4)
