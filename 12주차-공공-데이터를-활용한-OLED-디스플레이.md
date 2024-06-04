@@ -60,6 +60,8 @@
 
 (https:/javl.github.io/image2cpp)에서 아이콘을 변환할 수 있다.
 
+아래는 4개의 미세먼지 등급에 따른 얼굴 표정 아이콘 4종류의 코드이다.
+
 ```
 const unsigned char VeryGood [] PROGMEM = {
 	0x00, 0x0f, 0xf0, 0x00, 0x00, 0x7f, 0xfe, 0x00, 0x00, 0xff, 0xff, 0x00, 0x03, 0xff, 0xff, 0xc0, 
@@ -106,8 +108,12 @@ const unsigned char VeryBad [] PROGMEM = {
 };
 ```
 
+아두이노 editor 창에서 "new tab"을 선택하고 파일 이름을 "images.h"로 정한다.
+
 ![](https://ifh.cc/g/Z1wJd8.png)
 ![](https://ifh.cc/g/3KVarq.png)
+
+
 ![](https://ifh.cc/g/3pXwFz.png)
 
 ### 회로
