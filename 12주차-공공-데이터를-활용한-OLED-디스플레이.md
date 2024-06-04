@@ -19,6 +19,18 @@
 
 (https://www.data.go.kr/) 공공 데이터 포털에 접속한다.
 
+![](https://ifh.cc/g/Ylrn1m.png)
+![](https://ifh.cc/g/b3A4mz.png)
+![](https://ifh.cc/g/FrGcDh.png)
+![](https://ifh.cc/g/wMHMTo.png)
+![](https://ifh.cc/g/wpsbrz.png)
+![](https://ifh.cc/g/b3BnrQ.png)
+![](https://ifh.cc/g/VtcApx.jpg)
+![](https://ifh.cc/g/ZqCa1t.png)
+![](https://ifh.cc/g/Z1wJd8.png)
+![](https://ifh.cc/g/3KVarq.png)
+![](https://ifh.cc/g/3pXwFz.png)
+
 ### 데이터 미리 보기
 
 
