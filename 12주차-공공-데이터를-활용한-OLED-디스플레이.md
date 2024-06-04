@@ -113,6 +113,7 @@ const unsigned char VeryBad [] PROGMEM = {
 ![](https://ifh.cc/g/Z1wJd8.png)
 ![](https://ifh.cc/g/3KVarq.png)
 
+위의 코드를 images.h파일에 붙여 넣는다.
 
 ![](https://ifh.cc/g/3pXwFz.png)
 
