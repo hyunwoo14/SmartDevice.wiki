@@ -70,3 +70,25 @@ AWS의 장점은 크게 네가지로 속도 및 민첩성, 비용 효율성, 다
 # Node-RED 설치
 
 ### 설치 방법
+
+(http://nodejs.org)에 접속하여 윈도우용 node.js를 설치한다.
+
+![](https://ifh.cc/g/g3lWCd.jpg)
+
+명령 프롬프트 창을 열고 "npm install -g --unsafe-perm node-red" 명령어를 입력한다.
+
+![](https://ifh.cc/g/FycoB1.jpg)
+
+"npm install node-red-dashboard"명령어도 입력한다.
+
+![](https://ifh.cc/g/Dx08TT.jpg)
+
+"node-red" 명령어를 입력해 Node-RED를 실행한다.
+
+![](https://ifh.cc/g/p2yWTs.jpg)
+
+할당된 주소인 (http://127.0.0.1:1880/)를 입력하면 Node-Red를 사용할 수 있다.
+
+![](https://ifh.cc/g/qW3Vq5.jpg)
+
+
